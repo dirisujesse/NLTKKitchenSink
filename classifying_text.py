@@ -226,6 +226,8 @@ print(ext.hyp_words)
 #%%
 #Entropy and Info Gain algorithm for decision tree classification
 import numpy as np
+import utils.transport
+import utils.session
 def entropy(labels):
     freq = nltk.FreqDist(labels)
     prob = [freq.freq(l) for l in freq]
